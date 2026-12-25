@@ -1,0 +1,25 @@
+{
+  "name": "web-lab-08",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторна робота 8: тестування вебзастосунку «Менеджер рецептів» (варіант 19)",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "vitest run --reporter=verbose",
+    "test:e2e": "playwright test",
+    "demo:cases": "node demo.mjs cases",
+    "demo:api": "node demo.mjs api"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "supertest": "^7.3.2",
+    "vitest": "^4.1.12"
+  }
+}

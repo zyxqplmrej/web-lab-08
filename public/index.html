@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Менеджер рецептів</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Менеджер рецептів</h1>
+    <form id="form" novalidate>
+      <div class="field">
+        <label for="title">Назва рецепта</label>
+        <input id="title" name="title" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="minutes">Час приготування, хв (1–240)</label>
+        <input id="minutes" name="minutes" type="number" inputmode="numeric"
+               min="1" max="240" step="1" autocomplete="off">
+      </div>
+      <button type="submit">Додати</button>
+    </form>
+    <p id="status" role="status"></p>
+    <h2>Список рецептів</h2>
+    <ul id="recipes"></ul>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
