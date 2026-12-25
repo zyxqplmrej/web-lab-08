@@ -1,7 +1,7 @@
 // Правила валідації. Функції не залежать ні від HTTP, ні від DOM,
 // тому їх можна перевіряти без запуску сервера.
 
-export const TITLE_MIN = 3;
+export const TITLE_MIN = 4;
 export const TITLE_MAX = 60;
 export const MINUTES_MIN = 1;
 export const MINUTES_MAX = 240;
